@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <!-- Background -->
+  <rect width="180" height="180" fill="#1c1c1e" rx="36"/>
+  
+  <!-- G8 Text -->
+  <text x="90" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="92" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">
+    G8
+  </text>
+</svg>
