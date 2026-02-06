@@ -23,10 +23,10 @@ export default function Navbar() {
       transition={{ duration: 0.6 }}
       className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-white/5"
     >
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div className="flex items-center justify-between h-16">
-          <Link href="/" className="text-xl font-bold text-accent hover:text-accent-light transition-colors">
-            gazabowow
+      <div className="max-w-7xl mx-auto px-8 sm:px-10 lg:px-16">
+        <div className="flex items-center justify-between h-20">
+          <Link href="/" className="text-2xl md:text-3xl font-bold text-accent hover:text-accent-light transition-colors">
+            GZBWW
           </Link>
           
           <div className="hidden md:flex items-center space-x-8">
